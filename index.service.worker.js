@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797963261|4090225928';
+const CACHE_VERSION = '1797964144|4972980509';
 /** @type {string} */
 const CACHE_PREFIX = 'Fibrin-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
